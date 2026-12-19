@@ -1,5 +1,5 @@
 [workspace]
-members = ["math_symbols_wasm",
+members = ["cpi_analysis","math_symbols_wasm",
     # ここに作ったプログラムのフォルダ名を並べていく
     "md_search", "symbol_buttons",
 ]
